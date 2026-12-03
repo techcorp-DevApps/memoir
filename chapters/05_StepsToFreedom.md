@@ -1,7 +1,5 @@
 # STEPS TO FREEDOM
 
----
-
 I kept my head down. Read when I could.
 
 Eventually I got released early for good behaviour.
@@ -334,6 +332,6 @@ Her name was Sarah. Or maybe Sharon. I honestly can’t remember, which tells yo
 
 She was young. Late twenties. Fresh out of whatever degree you need to become a parole officer. By the book in a way that wasn’t cruel—just relentless.
 
-This is the policy and I will follow it to the letter.
+*This is the policy and I will follow it to the letter.*
 
 Somehow worse than cruelty. You can’t argue with policy.

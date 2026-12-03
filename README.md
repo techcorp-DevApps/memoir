@@ -1,4 +1,4 @@
-# Diary of a Chef
+# The Long Road To Nowhere
 
 A culinary memoir chronicling a professional kitchen journey across New Zealand and Australia.
 
@@ -47,7 +47,7 @@ Practical lessons numbered by cost—higher number means cheaper lesson. #1 is t
 ```
 ├── CLAUDE.md                 # AI assistant context file
 ├── /chapters/                # Chapter files by part
-├── /context/                 # Voice profile and project memory
+├── /context/                 # Voice, vocabulary, canon and project memory
 ├── /drafts/                  # Work in progress
 ├── /planning/                # Structure and timeline documents
 ├── /README.md/
@@ -57,15 +57,19 @@ Practical lessons numbered by cost—higher number means cheaper lesson. #1 is t
 
 ## Current Status
 
-**Version**: 1.3.0  
-**Word Count**: ~18,500  
-**Editorial Score**: 94/100
+**Version**: 1.5.0
+
+**Numbering**: Chapters 01–24, with chapter 07 intentionally reserved for the
+unreconstructed Grant's-kitchen bridge.
+
+**Current origin sequence**: `04_FourFlights.md` → `05_StepsToFreedom.md` →
+`06_StartingMonday.md` → gap at 07 → `08_Chicken&Mash.md`.
 
 ---
 
 ## AI Assistance
 
-This project uses AI-assisted writing with strict voice profile adherence and quality standards. See `CLAUDE.md` for full context and guidelines.
+This project uses AI-assisted writing with strict voice and vocabulary profile adherence and quality standards. See `CLAUDE.md` for full context and guidelines. Substantive memoir work uses both `context/chef-writer-context-profile.md` and its companion `context/vocabulary-context-profile.md`.
 
 ---
 

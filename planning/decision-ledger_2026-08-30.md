@@ -374,6 +374,13 @@ sausages** are in; *"my boy"* is **"my girl"** — a partner, not a son, which
 new opening and a bridge into §20 — which **largely dissolves B27**, since there is
 no longer a collision with `08_EarningTheRight.md`.
 
+**B27 CLOSED — author ruling, 2026-09-14.** Bosco selected the beginning of
+**EARNING THE RIGHT** as the earned placement for **I CAN COOK BETTER THAN YOU**.
+The recovered piece is integrated into `chapters/09_EarningTheRight.md`, followed
+by the approved confidence-to-apprenticeship bridge and the preserved existing
+chapter. The recovered draft remains provenance evidence; it is no longer an
+unplaced standalone manuscript chapter.
+
 ### New blockers from the recovery
 
 **B30 · Does the Jackson material go into §23? — ANSWERED: NO. It comes after.**
@@ -570,6 +577,13 @@ is cheap and lands first.
 access Bosco offered. It collapses steps 1 and 3 into one pass — read true state,
 then build the rename map against it. Part Zero (B20) can be sized after; the front
 of the book gets a reserved block rather than exact numbers.
+
+> **EXECUTED — 2026-09-09.** Bosco directed the numbering pass after development
+> of STEPS TO FREEDOM. That chapter now occupies 05; STARTING MONDAY is 06; the
+> unreconstructed Grant's-kitchen bridge remains visibly empty at 07; and every
+> later chapter moved forward by one number through 24. The earlier general stub
+> instruction is narrowed by the later explicit direction to leave interview gaps
+> empty. See `planning/chapter-numbering_2026-09-09.md` and writing plan v1.5.0.
 
 ---
 
@@ -808,6 +822,20 @@ already given, no further confirmation needed."
 Bosco's direct confirmation). Matrix rows 1 and 19 close **DONE**, and row 19's
 validation wording was corrected to match the plans rather than left to be
 re-tripped over by a later batch.
+
+### B44 · THE ONION WILL NOT WAIT FOR YOU / ChefTip #10 — AUTHOR-REVISED
+
+**Ruling, 12 September 2026.** The author-revised chapter replaces the former
+short, comedy-heavy version in `chapters/12_TheOnion.md`. The chapter now retains
+substantial vineyard narrative, the apprentice experience of being shown a
+basic technique as though it should already have been known, and a deliberate
+transition into ChefTip #10.
+
+Do not collapse the narrative and tip into one short lesson-entry in later edits.
+Do not restore the former invented service theatrics, generic panic, or dialogue.
+The author's revised wording is the current source. The intended wider structural
+direction remains to create contextual narrative space between ChefTips #10, #9
+and #8; this ruling updates #10 but does not by itself relocate #9 or #8.
 
 ---
 

@@ -8,7 +8,7 @@
 
 > **Project**: Culinary memoir chronicling a professional kitchen journey across New Zealand and Australia
 > **Author**: Bosco
-> **Current Version**: v1.3.0 (~18,500 words)
+> **Current Version**: v1.5.0
 > **Status**: Publication-ready foundation with active development on origin arc
 
 ---
@@ -20,7 +20,8 @@
 | **POV** | First-person, past-tense dominant |
 | **Tone** | Blunt, confident, profane with intent |
 | **Quality Bar** | Must generate "emotional rush, goosebumps, weight" |
-| **Voice Profile** | See `/context/chef-writer-context-profile.md` (v2.1.0) |
+| **Voice Profile** | See `/context/chef-writer-context-profile.md` (v2.3.0) |
+| **Vocabulary Profile** | See `/context/vocabulary-context-profile.md` (v1.0.0), used alongside the voice profile |
 | **Historical Accuracy** | Non-negotiable — ages, timelines, names must be precise |
 
 ---
@@ -49,7 +50,11 @@ Content succeeds when it transports Bosco back to actual moments—when reading 
 
 ## 2. Voice Profile Summary
 
-The full profile lives at `/context/chef-writer-context-profile.md`. Key elements:
+The full voice profile lives at `/context/chef-writer-context-profile.md`. The companion vocabulary profile lives at `/context/vocabulary-context-profile.md` and governs lexical precision, technical terminology, sensory specificity, register, semantic boundaries, repetition control, and vocabulary revision checks. It strengthens word choice without replacing the author's voice, rhythm, factual authority, or approved wording.
+
+Read both profiles before substantive drafting, revision, consolidation, or lexical review. The vocabulary profile uses Anthony Bourdain's *Kitchen Confidential* as a craft reference for precise, concrete hospitality vocabulary. It is an influence on descriptive accuracy and range, never a licence to imitate Bourdain, import his persona, invent detail, or overwrite Bosco's established vocabulary.
+
+Key voice elements:
 
 ### Identity Blend
 - Equal parts **shit-kicker apprentice**, hardened line cook, and self-aware adult looking back
@@ -84,6 +89,18 @@ The full profile lives at `/context/chef-writer-context-profile.md`. Key element
 
 ---
 
+## Editorial Repetition, Scene Economy & Vividness (Author ruling — 13 September 2026)
+
+Repetition in memoir writing is unacceptable when it repeats vocabulary, scene explication, technical explanation, imagery, or narrative meaning already established in an adjacent or recently read chapter.
+
+A repeated word or passage must not be replaced mechanically with an arbitrary synonym. Revise, recast, or remove it only when the new wording carries the same contextual purpose and has not already been used nearby. If a replacement adds no value, cut the duplication.
+
+Every return to material must add new information, perspective, consequence, or sensory specificity. Do not repeat groundwork the reader has already earned. A retrospective flashback is acceptable when an earlier established scene is substantially distant and the current passage requires that scene to function.
+
+The desired descriptive standard is precise, concrete hospitality vocabulary that lets the reader picture the kitchen, food, or travel scene from the words alone, with Anthony Bourdain as a craft reference. This is an influence on vividness and scene construction, not an instruction to imitate his voice. The narrator’s actual vocabulary, humour, profanity, factual boundaries, and natural cadence remain authoritative. Do not make the prose ornate or generic in pursuit of vividness.
+
+Before delivering a revision, read the relevant preceding and following chapters and test for lexical, conceptual, image-level, and scene-level overlap. Monitor repeated intensifiers and distinctive words such as “considerable”, “substantial”, “awkward” and “awkwardness” as examples, while treating the rule as broader than a banned-word list.
+
 ## 3. Current Manuscript State
 
 ### Completed Sections
@@ -91,16 +108,17 @@ The full profile lives at `/context/chef-writer-context-profile.md`. Key element
 | Section | ChefTip | Status |
 |---------|---------|--------|
 | CATCH YA ON THE FLIPSIDE | — | ✓ complete |
-| MAGIC TRICK | — | ✓ complete |
+| MAGIC TRICK | — | ✓ Complete — `chapters/01_MagicTrick.md` (author ruling, 2026-09-22) |
 | FRESH FOR UNLOCK | — | ✓ Draft v0.4 |
-| FOUR FLIGHTS | — | ✓ Complete — `chapters/04_FourFlights.md` |
-| STARTING MONDAY | — | ✓ Complete — `chapters/05_StartingMonday.md` |
-| *[gap at 06 — Grant's kitchen]* | — | drafted inside `drafts/TheEarlyDays.md`, not split out. Culinary school first day now sits inside `05_StartingMonday.md` |
+| FOUR FLIGHTS | — | ✓ Complete — `chapters/02_FourFlights.md` (author ruling, 2026-09-22) |
+| STEPS TO FREEDOM | — | ✓ Complete — `chapters/03_StepsToFreedom.md` (author ruling, 2026-09-22) |
+| STARTING MONDAY | — | ✓ Complete — `chapters/04_StartingMonday.md` (author ruling, 2026-09-22) |
+| *[gap at 07 — Grant's kitchen]* | — | Intentional. Recovery material exists, but the chapter has not yet been reconstructed by interview. |
 | CHICKEN AND MASH | — | ✓ Complete |
-| EARNING THE RIGHT | (intro) | ✓ Complete |
+| EARNING THE RIGHT | (intro) | ✓ Complete — integrates **I CAN COOK BETTER THAN YOU** by author ruling, 2026-09-14 |
 | SET UP YOUR STATION | #11 (free) | ✓ Complete |
 | FAT SAM | — | ✓ Complete |
-| THE ONION WILL NOT WAIT FOR YOU | #10 | ✓ Complete |
+| THE ONION WILL NOT WAIT FOR YOU | #10 | ✓ Author-revised 2026-09-12 — expanded narrative and restored ChefTip bridge |
 | NEVER TAKE YOUR EYES OFF THE STOCKPOT | #9 | ✓ Complete |
 | HOT TRAYS DON'T ANNOUNCE THEMSELVES | #8 | ✓ Complete |
 | THE ONES WHO STAY | — | ✓ Complete |
@@ -111,17 +129,17 @@ The full profile lives at `/context/chef-writer-context-profile.md`. Key element
 | COAST OR CLIMB | — | ✓ Complete |
 | GOOSE & GANDER | #5 | ✓ Complete |
 | THE FRENCH CHEF IN AN ITALIAN KITCHEN | — | ✓ Complete |
-| I CAN COOK BETTER THAN YOU | — | ✓ Written — **recovered 2026-08-30** to `drafts/19_ICanCookBetterThanYou_v1.2.0.md`. Never previously committed |
+| I CAN COOK BETTER THAN YOU | — | ✓ Integrated into `chapters/09_EarningTheRight.md` by author ruling, 2026-09-14. The recovered draft remains provenance evidence, not a separate current chapter. |
 | THE PEOPLE WHO LAUGH WHILE YOU'RE DROWNING | — | ✓ Written — **recovered 2026-08-30** to `drafts/20_ThePeopleWhoLaugh_v1.2.0.md`. Never previously committed |
 | YOU'RE ONLY AS GOOD AS YOUR LAST SERVICE | #1 | ✓ Written — **recovered 2026-08-30** to `drafts/23_YoureOnlyAsGoodAsYourLastService_v1.2.0.md`. Closing quote truncated. **Jackson material deliberately NOT in it — see below** |
 
 ### Active Development
 
-**THE LONG ROAD TO NOWHERE** — Pre-kitchen origin section:
-- `0.1 CATCH YA ON THE FLIPSIDE` — ✓ Approved
-- `0.2 MAGIC TRICK` — ✓ Draft v0.4
-- `0.3 FRESH FOR UNLOCK` — In progress
-- Remaining origin chapters: Prison details, parole officer, culinary school, Grant's kitchen
+**Origin arc** — Pre-kitchen section:
+- `01 MAGIC TRICK` — ✓ Complete
+- `02 FOUR FLIGHTS` — ✓ Complete
+- `03 STEPS TO FREEDOM` — ✓ Complete
+- `04 STARTING MONDAY` — ✓ Complete
 
 **THE LIBRARY** — Dave friendship arc (placeholder)
 
@@ -131,7 +149,7 @@ The full profile lives at `/context/chef-writer-context-profile.md`. Key element
   retrospective slots; they may land anywhere up to the close of the career arc
 - Chef Gavin proper introduction — placeholder marked in the v1.2.0 draft set
 - Leaving the industry narrative
-- Bridge content for Dave/Italian kitchen arc — `chapters/22_Dave.md` is a stub
+- Bridge content for Dave/Italian kitchen arc — `chapters/23_Dave.md` is a stub
 - **PART ZERO** — childhood to early teens, before incarceration. Sits in front of
   `01_CatchYaOnTheFlipSide.md`. Raised 30 Aug 2026, unscoped
 - **PART SEVEN — after the ladder.** Jackson, the family's grief, Madison growing
@@ -139,9 +157,12 @@ The full profile lives at `/context/chef-writer-context-profile.md`. Key element
 - RETURN TO YULARA — scoped (Segments 1–11), drafted to
   `drafts/YULARA_ReturnToYulara_v1.0.md`. **One chapter** (ruled 30 Aug).
   Interview paused at Segment 11; tenure's end and further flagship dishes
-  outstanding. `chapters/23_ReturnToYulara.md` remains a stub — only Bosco promotes
-- **Numbering**: files run 01–23 with a gap at 06. Alignment plus stub files for
-  unwritten chapters is ruled but **not executed** — see the ledger, B11
+  outstanding. `chapters/24_ReturnToYulara.md` remains a stub — only Bosco promotes
+- **Numbering**: the author-directed completed opening sequence is 01 MAGIC
+  TRICK; 02 FOUR FLIGHTS; 03 STEPS TO FREEDOM; 04 STARTING MONDAY. The former
+  chapter 03 was merged into the extended chapter 02. Downstream renumbering
+  must follow the governing record, not legacy filenames. See
+  `planning/chapter-numbering_2026-09-22.md`.
 
 ---
 
@@ -171,6 +192,15 @@ ChefTips are numbered by **cost** — higher number = cheaper lesson.
 4. **Humiliation/Realisation** — Internal monologue, shame, public calling-out
 5. **Reflection** — What it taught about craft, presence, standards
 6. **ChefTip Block** — `## ChefTip #X` with the quotable rule in *italics* and expansion
+
+**Author ruling — 12 September 2026:** A substantial memoir chapter that carries
+a ChefTip must retain both functions: the lived narrative develops first, then a
+clear bridge leads into the explicit tip. Do not compress the chapter into the
+ChefTip or remove the ChefTip transition while revising the narrative. The
+author-revised `chapters/12_TheOnion.md` is the current reference for this
+relationship. The broader ChefTip sequence must leave room for chapter and scene
+growth; #10, #9 and #8 are not to remain an automatically back-to-back run when
+that structural redistribution is completed.
 
 ---
 
@@ -360,7 +390,8 @@ Each piece must pass:
 ├── README.md                          # Project overview for GitHub
 │
 ├── /context/
-│   ├── chef-writer-context-profile.md # Voice profile v2.1.0
+│   ├── chef-writer-context-profile.md # Voice profile v2.3.0
+│   ├── vocabulary-context-profile.md  # Lexical and vocabulary profile v1.0.0
 │   └── project-memory.md              # Condensed learnings & state
 │
 ├── /planning/
@@ -428,7 +459,8 @@ Each piece must pass:
 1. Review this CLAUDE.md for current state and standards
 2. Check `/planning/manuscript-structure.md` for what's complete vs pending
 3. Read `/context/chef-writer-context-profile.md` for voice requirements
-4. Identify specific task (new chapter, revision, interview, etc.)
+4. Read `/context/vocabulary-context-profile.md` for vocabulary and lexical requirements
+5. Identify specific task (new chapter, revision, interview, etc.)
 
 ### Writing New Content
 
@@ -517,7 +549,7 @@ Applies to every session. A thorough investigation still gets a short report.
 *Version: 1.6.1*
 
 **Current open decisions: `planning/decision-ledger_2026-08-30.md`.**
-**Current plan: `planning/writing-plan_v1.4.0.md`.**
+**Current plan: `planning/writing-plan_v1.5.0.md`.**
 
 **Structural ruling, 30 Aug 2026:** the manuscript has **no fixed extent** — it has
 grown at both ends. The **ChefTip ladder closes at §23, before the book does.** The
